@@ -49,17 +49,17 @@ const SITE_DESCRIPTION = 'Write, run and share Python programs in your browser: 
 const html = standalone
   ? ['<!doctype html><html lang="en"><head><meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width,initial-scale=1">',
-    '<title>FastBlips</title>',
+    '<title>BlipKit</title>',
     // What search results and link previews (Slack, iMessage, social media)
     // show. Link previews need absolute URLs.
     `<meta name="description" content="${SITE_DESCRIPTION}">`,
-    '<link rel="canonical" href="https://fastblips.com/">',
+    '<link rel="canonical" href="https://blipkit.dev/">',
     '<meta property="og:type" content="website">',
-    '<meta property="og:site_name" content="FastBlips">',
-    '<meta property="og:title" content="FastBlips">',
+    '<meta property="og:site_name" content="BlipKit">',
+    '<meta property="og:title" content="BlipKit">',
     `<meta property="og:description" content="${SITE_DESCRIPTION}">`,
-    '<meta property="og:url" content="https://fastblips.com/">',
-    '<meta property="og:image" content="https://fastblips.com/icon-512.png">',
+    '<meta property="og:url" content="https://blipkit.dev/">',
+    '<meta property="og:image" content="https://blipkit.dev/icon-512.png">',
     '<meta property="og:image:width" content="512">',
     '<meta property="og:image:height" content="512">',
     '<meta name="twitter:card" content="summary">',
